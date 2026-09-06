@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <Container version="2">
   <Name>B+ Ark Server Controller</Name>
-  <Repository>ghcr.io/boss898989/bplus-ark-server-controller-unraid:1.3</Repository>
+  <Repository>ghcr.io/boss898989/bplus-ark-server-controller-unraid</Repository>
   <Registry>https://github.com/Boss898989/B-Plus-Ark-Server-Controller/pkgs/container/bplus-ark-server-controller-unraid</Registry>
   <Network>bridge</Network>
   <Shell>sh</Shell>
